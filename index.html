@@ -730,6 +730,18 @@
       padding-left: 20px;
     }
 
+    /* auth section: last block of the left group, slant its right edge like main */
+    #authState {
+      clip-path: polygon(0 0, 100% 0, calc(100% - 12px) 100%, 0 100%);
+      padding-right: 20px;
+    }
+
+    /* "ready" section: first block of the right group, slant its left edge too */
+    .statusline .status-segment.is-muted#statusMessage {
+      clip-path: polygon(14px 0, 100% 0, calc(100% - 12px) 100%, 0 100%);
+      padding-left: 22px;
+    }
+
     /* buffer-count segment: breathe before the % section overlap */
     #bufCountSegment {
       padding-right: 20px;
